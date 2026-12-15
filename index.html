@@ -4,9 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="refresh" content="0; url=/qr-bridge/">
-<title>リダイレクト中...</title>
+<meta name="theme-color" content="#101311">
+<meta name="description" content="Daisuke (dice) のポートフォリオ">
+<title>Daisuke / dice | ポートフォリオ</title>
+<style>
+html { background: #101311; color: #dce5de; color-scheme: dark; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; font-family: "IBM Plex Sans JP", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", system-ui, sans-serif; }
+main { padding: 24px; }
+h1 { margin: 0; font: 700 clamp(40px, 11vw, 60px)/1.1 "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: -0.02em; }
+h1 span { font-size: 0.5em; color: #8f9c95; }
+p { margin: 20px 0 28px; font-size: 16px; color: #8f9c95; }
+p::before { content: ">_"; margin-right: 0.6em; font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; color: #e8b34b; animation: blink 1s steps(1) infinite; }
+a { display: inline-block; padding: 10px 18px; border-radius: 4px; background: #e8b34b; color: #101311; font-size: 15px; font-weight: 700; text-decoration: none; animation: show 0.3s 3s both; }
+a:focus-visible { outline: 2px solid #dce5de; outline-offset: 3px; }
+@keyframes blink { 50% { opacity: 0.25; } }
+@keyframes show { from { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { p::before { animation: none; } }
+</style>
 </head>
 <body>
-<p>ページを移動しています。自動的に転送されない場合は、<a href="/qr-bridge/">こちら</a>をクリックしてください。</p>
+<main>
+<h1>Daisuke <span>/ dice</span></h1>
+<p>ポートフォリオを開いています</p>
+<a href="/qr-bridge/">ポートフォリオを開く</a>
+</main>
 </body>
 </html>
